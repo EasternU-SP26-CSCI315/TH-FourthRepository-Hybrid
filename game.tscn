@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://cglehu0k6x42m"]
+
+[ext_resource type="Script" uid="uid://vaatt7n6md87" path="res://game.gd" id="1_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://bgwc1nhdtlb2x" path="res://ball.tscn" id="2_feb5d"]
+[ext_resource type="Texture2D" uid="uid://dlci58neudm5n" path="res://medieval-castle-dungeon-wall-game-cartoon-vector/2303.w064.n002.35B.p1.35.jpg" id="3_feb5d"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_e2o6t")
+enemy_scene = ExtResource("2_feb5d")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(572.75, 323)
+scale = Vector2(0.193209, 0.24)
+texture = ExtResource("3_feb5d")
+
+[node name="player" parent="." instance=ExtResource("2_feb5d")]
+position = Vector2(98, 224)
+speed = 150
+
+[node name="timer" type="Timer" parent="."]
+wait_time = 2.0
+autostart = true

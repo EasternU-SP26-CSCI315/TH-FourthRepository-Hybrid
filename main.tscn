@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://pgrvmp8o4t6v"]
+
+[ext_resource type="Script" uid="uid://dwcr8imbrp47b" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ig7tw")
+
+[node name="button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 373.0
+offset_top = 268.0
+offset_right = 771.0
+offset_bottom = 355.0
+text = "Start!"
+
+[connection signal="pressed" from="button" to="." method="_on_button_pressed"]
